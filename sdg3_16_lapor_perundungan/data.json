@@ -1,0 +1,32 @@
+[
+  {
+    "pelapor": "Anonim",
+    "kelas": "X RPL 1",
+    "jenis": "Verbal",
+    "dampak": "Mental",
+    "kronologi": "Diejek soal fisik setiap jam istirahat",
+    "status": "Selesai",
+    "tindak_lanjut": "Konseling guru BK dan mediasi dengan wali kelas",
+    "waktu_lapor": "2026-12-01 09:15"
+  },
+  {
+    "pelapor": "Dina",
+    "kelas": "X TKJ 2",
+    "jenis": "Fisik",
+    "dampak": "Fisik dan mental",
+    "kronologi": "Didorong sampai jatuh di tangga, tangan terkilir",
+    "status": "Proses",
+    "tindak_lanjut": "Dirawat di UKS, pemanggilan pelaku oleh guru BK",
+    "waktu_lapor": "2026-12-03 13:40"
+  },
+  {
+    "pelapor": "Anonim",
+    "kelas": "XI RPL 1",
+    "jenis": "Siber",
+    "dampak": "Belum diketahui",
+    "kronologi": "Foto disebar di grup kelas tanpa izin",
+    "status": "Antri",
+    "tindak_lanjut": "-",
+    "waktu_lapor": "2026-12-04 10:05"
+  }
+]
